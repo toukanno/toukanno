@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">Tokanno — Full-Stack Engineer</title>
+  <desc id="desc">AI and automation, web engineering and developer tools</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#18314e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#79e4d6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8bbce8" stroke-opacity=".065"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="236" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="236" rx="14" fill="url(#grid)"/>
+  <g fill="none" stroke="#58a6ff" stroke-opacity=".23" stroke-width="2">
+    <path d="M870 32H1020L1130 142H1180"/>
+    <path d="M892 204H1018L1130 92H1180"/>
+    <path d="M945 53L1070 178H1152"/>
+    <circle cx="1020" cy="32" r="5" fill="#58a6ff"/>
+    <circle cx="1018" cy="204" r="5" fill="#79e4d6"/>
+    <circle cx="1070" cy="178" r="4" fill="#79e4d6"/>
+    <circle cx="1130" cy="92" r="5" fill="#58a6ff"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="55" y="48" fill="#79e4d6" font-size="14" letter-spacing="2">WEB ENGINEERING  /  AI &amp; AUTOMATION</text>
+    <text x="52" y="116" fill="#f0f6fc" font-size="61" font-weight="700" letter-spacing="-2">Tokanno</text>
+    <text x="56" y="158" fill="#95c8ff" font-size="24" font-weight="500">Full-Stack Engineer</text>
+    <text x="56" y="197" fill="#a9b9c9" font-size="15">PHP / Laravel  ·  TypeScript  ·  AI-powered tools</text>
+  </g>
+  <rect x="56" y="219" width="180" height="3" rx="1.5" fill="url(#accent)"/>
+  <g stroke="#79c0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".85">
+    <path d="M970 93L935 118L970 143"/>
+    <path d="M1070 93L1105 118L1070 143"/>
+    <path d="M1034 83L1006 153" stroke="#79e4d6"/>
+  </g>
+</svg>
