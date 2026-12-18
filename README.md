@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3154,100:0d1117&height=210&section=header&text=Tokanno&fontSize=52&fontColor=f0f6fc&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20AI%20%26%20Automation&descSize=17&descColor=79c0ff&descAlignY=55" alt="Tokanno — Full-Stack Engineer | AI & Automation" width="100%" />
+<img src="./assets/profile-header.svg" alt="Tokanno — Full-Stack Engineer | AI &amp; Automation" width="100%" />
 
 ### Web engineering meets AI-powered product development.
 
@@ -84,12 +84,7 @@ I build web applications, AI-powered tools, and desktop software, with a focus o
 
 <div align="center">
 
-<a href="https://github.com/toukanno">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=toukanno&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-</a>
-<a href="https://github.com/toukanno?tab=repositories">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toukanno&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</a>
+[View repositories](https://github.com/toukanno?tab=repositories) · [View contribution activity](https://github.com/toukanno#js-contribution-activity)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/toukanno/toukanno/output/github-contribution-grid-snake-dark.svg" />
@@ -106,7 +101,5 @@ I build web applications, AI-powered tools, and desktop software, with a focus o
 **Build tools that build more tools.**
 
 技術で、次の可能性をつくる。
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3154,100:0d1117&height=90&section=footer" alt="" width="100%" />
 
 </div>
