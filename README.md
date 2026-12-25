@@ -2,7 +2,7 @@
 
 <a href="https://toukanno.github.io/"><img src="./assets/night.svg" width="100%" alt="toukanno — Full-stack engineer · Web apps / AI tools / Games" /></a>
 
-### Laravelで業務システムを、Electronで開発ツールを。ときどき、ゲームも。
+### 業務を支えるWebアプリ、開発を加速するAIツール、遊べるゲーム。
 
 <p>
   <a href="https://toukanno.github.io/"><img src="https://img.shields.io/badge/Portfolio-67F5DF?style=for-the-badge" alt="Portfolio" height="28" /></a>
