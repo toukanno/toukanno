@@ -16,12 +16,12 @@
 ## Selected projects
 
 <a href="https://pokemon-damage-calculator-three.vercel.app/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
-<a href="https://github.com/toukanno/video-auto-editor-2"><img src="./assets/video.svg" width="32%" alt="Video Auto Editor — Electron" /></a>
-<a href="https://github.com/toukanno/rainbowmd-pages"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
+<a href="https://dungeon-jinrou.vercel.app/"><img src="./assets/dungeon-jinrou.svg" width="32%" alt="ダンジョン人狼 — Web Game" /></a>
+<a href="https://landing-tau-woad.vercel.app/"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
 
 **[01　ポケモンダメージ計算](https://pokemon-damage-calculator-three.vercel.app/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
 
-**[02　Video Auto Editor](https://github.com/toukanno/video-auto-editor-2)**　テーマを入力すると、AIが台本と素材を作成。音声合成、動画の書き出し、YouTubeへの投稿までを自動化します。
+**[02　ダンジョン人狼](https://dungeon-jinrou.vercel.app/)**　ダンジョンを舞台にした人狼ゲームです。
 
 **[03　RainbowMD](https://landing-tau-woad.vercel.app/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
 
