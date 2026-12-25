@@ -16,12 +16,12 @@
 ## Selected projects
 
 <a href="https://pokemon-damage-calculator-three.vercel.app/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
-<a href="https://dungeon-jinrou.vercel.app/"><img src="./assets/dungeon-jinrou.svg" width="32%" alt="ダンジョン人狼 — Web Game" /></a>
+<a href="https://werewolf-judgment-ai-web.vercel.app/"><img src="./assets/ai-werewolf.svg" width="32%" alt="AI人狼 — Web Game" /></a>
 <a href="https://landing-tau-woad.vercel.app/"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
 
 **[01　ポケモンダメージ計算](https://pokemon-damage-calculator-three.vercel.app/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
 
-**[02　ダンジョン人狼](https://dungeon-jinrou.vercel.app/)**　ダンジョンを舞台にした人狼ゲームです。
+**[02　AI人狼](https://werewolf-judgment-ai-web.vercel.app/)**　AIと同じ村に入り、議論と投票で勝敗を競うブラウザゲームです。
 
 **[03　RainbowMD](https://landing-tau-woad.vercel.app/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
 
