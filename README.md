@@ -15,11 +15,11 @@
 
 ## Selected projects
 
-<a href="https://github.com/toukanno/ai-usage-bar"><img src="./assets/usage.svg" width="32%" alt="AI Usage Bar — macOS" /></a>
+<a href="https://pokemon-damage-calculator-three.vercel.app/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
 <a href="https://github.com/toukanno/video-auto-editor-2"><img src="./assets/video.svg" width="32%" alt="Video Auto Editor — Electron" /></a>
 <a href="https://github.com/toukanno/rainbowmd-pages"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
 
-**[01　AI Usage Bar](https://toukanno.github.io/ai-usage-bar/)**　エディタを開いたまま、MacのメニューバーでClaudeとCodexの残り利用枠を確認できます。
+**[01　ポケモンダメージ計算](https://pokemon-damage-calculator-three.vercel.app/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
 
 **[02　Video Auto Editor](https://github.com/toukanno/video-auto-editor-2)**　テーマを入力すると、AIが台本と素材を作成。音声合成、動画の書き出し、YouTubeへの投稿までを自動化します。
 
