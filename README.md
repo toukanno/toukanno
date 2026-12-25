@@ -1,17 +1,26 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Tokanno — Full-Stack Engineer | AI &amp; Automation" width="100%" />
+<img src="./assets/night.svg" width="100%" alt="toukanno — Full-stack engineer · Web apps / AI tools / Games" />
 
-### Web engineering meets AI-powered product development.
+### Laravelで業務システムを、Electronで開発ツールを。ときどき、ゲームも。
 
-Webシステム開発を軸に、AI・自動化・デスクトップアプリへ。
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-toukanno.dev-1f6feb?style=for-the-badge&logo=vercel&logoColor=white)](https://toukanno.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-toukanno-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toukanno)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/memo_color)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/toukanno)
+[**Portfolio ↗**](https://toukanno.github.io/)　 /　 [X](https://x.com/memo_color)　 /　 [LinkedIn](https://linkedin.com/in/toukanno)　 /　 [Repositories](https://github.com/toukanno?tab=repositories)
 
 </div>
+
+## Selected projects
+
+<a href="https://github.com/toukanno/ai-usage-bar"><img src="./assets/usage.svg" width="32%" alt="AI Usage Bar — macOS" /></a>
+<a href="https://github.com/toukanno/video-auto-editor-2"><img src="./assets/video.svg" width="32%" alt="Video Auto Editor — Electron" /></a>
+<a href="https://github.com/toukanno/rainbowmd-pages"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
+
+**[01　AI Usage Bar](https://toukanno.github.io/ai-usage-bar/)**　エディタを開いたまま、MacのメニューバーでClaudeとCodexの残り利用枠を確認できます。
+
+**[02　Video Auto Editor](https://github.com/toukanno/video-auto-editor-2)**　テーマを入力すると、AIが台本と素材を作成。音声合成、動画の書き出し、YouTubeへの投稿までを自動化します。
+
+**[03　RainbowMD](https://landing-tau-woad.vercel.app/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
+
+> **ひと休み。** [Maze Runner で遊ぶ →](https://toukanno.github.io/maze-runner/)　毎回変わる迷路で自己ベストに挑戦。矢印キーかスワイプで操作できます。 [生成ロジックを見る](https://github.com/toukanno/maze-runner)
 
 ## About me
 
@@ -26,20 +35,21 @@ I build web applications, AI-powered tools, and desktop software, with a focus o
 | **Desktop & Frontend** | Electron・React・TypeScriptによるアプリ開発 |
 | **Engineering Quality** | テスト・コードレビュー・CI/CD・継続的な改善 |
 
-## Featured projects
+<details>
+<summary><strong>More projects　／　ほかの開発プロジェクト</strong></summary>
 
-公開リポジトリから、注力分野ごとに代表的なプロジェクトを紹介します。
 
 | Project | Description |
 | :--- | :--- |
-| [**AI Usage Bar**](https://github.com/toukanno/ai-usage-bar) · [Website](https://toukanno.github.io/ai-usage-bar/) | Claude / Codex の利用状況を確認する macOS メニューバーアプリ |
+| [**AI UI Kit**](https://github.com/toukanno/ai-ui-kit) | ReactとTypeScriptで作った、AIモデル選択やAPIキー設定の共通コンポーネント |
 | [**AI App Factory**](https://github.com/toukanno/ai-app-factory) | ブラウザ拡張・デスクトップ・Webユーティリティ11本をまとめたモノレポ |
-| [**Video Auto Editor v2**](https://github.com/toukanno/video-auto-editor-2) | AIによる台本・画像・音声生成から動画レンダリング・投稿までを自動化するデスクトップアプリ |
 | [**VideoFactory AI**](https://github.com/toukanno/video-auto-editor-1) | Laravel / FFmpeg による文字起こし・字幕・動画編集の自動化パイプライン |
 | [**Electron Business App Template**](https://github.com/toukanno/electron-business-app-template) | Electron / React / TypeScript / SQLite による業務帳票管理アプリ |
 | [**AI App Idea Generator**](https://github.com/toukanno/ai-app-idea-generator) · [Website](https://toukanno.github.io/ai-app-idea-generator/) | OpenRouter / GitHub Actions によるアプリアイデアの自動生成・公開 |
 | [**Morning Meeting Generator**](https://github.com/toukanno/asakai-app) | Electron / React Native による朝会支援アプリ |
 | [**Custom Battle Simulator**](https://github.com/toukanno/pokemon-custom-battle-simulator) | JavaScriptによるターン制バトルエンジン・対戦分析API・ユニットテスト |
+
+</details>
 
 ## Tech stack
 
