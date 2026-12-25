@@ -4,7 +4,12 @@
 
 ### Laravelで業務システムを、Electronで開発ツールを。ときどき、ゲームも。
 
-[**Portfolio ↗**](https://toukanno.github.io/)　 /　 [X](https://x.com/memo_color)　 /　 [LinkedIn](https://linkedin.com/in/toukanno)　 /　 [Repositories](https://github.com/toukanno?tab=repositories)
+<p>
+  <a href="https://toukanno.github.io/"><img src="https://img.shields.io/badge/Portfolio-67F5DF?style=for-the-badge" alt="Portfolio" height="28" /></a>
+  <a href="https://x.com/memo_color"><img src="https://img.shields.io/badge/X-F58BAA?style=for-the-badge&amp;logo=x&amp;logoColor=101529" alt="X" height="28" /></a>
+  <a href="https://linkedin.com/in/toukanno"><img src="https://img.shields.io/badge/LinkedIn-B9B3F5?style=for-the-badge" alt="LinkedIn" height="28" /></a>
+  <a href="https://github.com/toukanno?tab=repositories"><img src="https://img.shields.io/badge/Repositories-FFD17A?style=for-the-badge&amp;logo=github&amp;logoColor=101529" alt="Repositories" height="28" /></a>
+</p>
 
 </div>
 
