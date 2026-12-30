@@ -15,15 +15,15 @@
 
 ## Selected projects
 
-<a href="https://pokemon-damage-calculator-three.vercel.app/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
-<a href="https://werewolf-judgment-ai-web.vercel.app/"><img src="./assets/ai-werewolf.svg" width="32%" alt="AI人狼 — Web Game" /></a>
-<a href="https://landing-tau-woad.vercel.app/"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
+<a href="https://damage.toukanno.com/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
+<a href="https://battle.toukanno.com/"><img src="./assets/pokemon-battle.svg" width="32%" alt="ポケモン バトルシミュレーター — Web Game" /></a>
+<a href="https://rainbowmd.toukanno.com/"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
 
-**[01　ポケモンダメージ計算](https://pokemon-damage-calculator-three.vercel.app/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
+**[01　ポケモンダメージ計算](https://damage.toukanno.com/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
 
-**[02　AI人狼](https://werewolf-judgment-ai-web.vercel.app/)**　AIと同じ村に入り、議論と投票で勝敗を競うブラウザゲームです。
+**[02　ポケモン バトルシミュレーター](https://battle.toukanno.com/)**　パーティーを組んで、技やタイプ相性を考えながらブラウザで対戦を試せます。
 
-**[03　RainbowMD](https://landing-tau-woad.vercel.app/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
+**[03　RainbowMD](https://rainbowmd.toukanno.com/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
 
 > **ひと休み。** [Maze Runner で遊ぶ →](https://toukanno.github.io/maze-runner/)　毎回変わる迷路で自己ベストに挑戦。矢印キーかスワイプで操作できます。 [生成ロジックを見る](https://github.com/toukanno/maze-runner)
 
@@ -52,7 +52,7 @@ I build web applications, AI-powered tools, and desktop software, with a focus o
 | [**Electron Business App Template**](https://github.com/toukanno/electron-business-app-template) | Electron / React / TypeScript / SQLite による業務帳票管理アプリ |
 | [**AI App Idea Generator**](https://github.com/toukanno/ai-app-idea-generator) · [Website](https://toukanno.github.io/ai-app-idea-generator/) | OpenRouter / GitHub Actions によるアプリアイデアの自動生成・公開 |
 | [**Morning Meeting Generator**](https://github.com/toukanno/asakai-app) | Electron / React Native による朝会支援アプリ |
-| [**Custom Battle Simulator**](https://github.com/toukanno/pokemon-custom-battle-simulator) | JavaScriptによるターン制バトルエンジン・対戦分析API・ユニットテスト |
+| [**AI人狼**](https://werewolf-judgment-ai-web.vercel.app/) · [Source](https://github.com/toukanno/werewolf-judgment-ai-web) | AIの村人と議論・投票を楽しむブラウザゲーム |
 
 </details>
 
