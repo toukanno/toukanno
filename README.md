@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://toukanno.github.io/"><img src="./assets/night.svg" width="100%" alt="toukanno — Full-stack engineer · Web apps / AI tools / Games" /></a>
+<a href="https://toukanno.com/"><img src="./assets/night.svg" width="100%" alt="toukanno — Full-stack engineer · Web apps / AI tools / Games" /></a>
 
 ### 業務を支えるWebアプリ、開発を加速するAIツール、遊べるゲーム。
 
 <p>
-  <a href="https://toukanno.github.io/"><img src="https://img.shields.io/badge/Portfolio-67F5DF?style=for-the-badge" alt="Portfolio" height="28" /></a>
+  <a href="https://toukanno.com/"><img src="https://img.shields.io/badge/Portfolio-67F5DF?style=for-the-badge" alt="Portfolio" height="28" /></a>
   <a href="https://x.com/memo_color"><img src="https://img.shields.io/badge/X-F58BAA?style=for-the-badge&amp;logo=x&amp;logoColor=101529" alt="X" height="28" /></a>
   <a href="https://linkedin.com/in/toukanno"><img src="https://img.shields.io/badge/LinkedIn-B9B3F5?style=for-the-badge" alt="LinkedIn" height="28" /></a>
   <a href="https://github.com/toukanno?tab=repositories"><img src="https://img.shields.io/badge/Repositories-FFD17A?style=for-the-badge&amp;logo=github&amp;logoColor=101529" alt="Repositories" height="28" /></a>
@@ -15,17 +15,24 @@
 
 ## Selected projects
 
-<a href="https://damage.toukanno.com/"><img src="./assets/pokemon-damage.svg" width="32%" alt="ポケモンダメージ計算 — Web App" /></a>
-<a href="https://battle.toukanno.com/"><img src="./assets/pokemon-battle.svg" width="32%" alt="ポケモン バトルシミュレーター — Web Game" /></a>
-<a href="https://rainbowmd.toukanno.com/"><img src="./assets/rainbow.svg" width="32%" alt="RainbowMD — macOS and Windows" /></a>
+<p>
+  <a href="https://damage.toukanno.com/"><img src="./assets/pokemon-damage.svg" width="49%" alt="ポケモンダメージ計算 — Web App" /></a>
+  <a href="https://battle.toukanno.com/"><img src="./assets/pokemon-battle.svg" width="49%" alt="ポケモン カスタム対戦シミュレーター — Web Game" /></a>
+  <a href="https://rainbowmd.toukanno.com/"><img src="./assets/rainbow.svg" width="49%" alt="RainbowMD — Mac + Windows" /></a>
+  <a href="https://ideas.toukanno.com/"><img src="./assets/ai-app-ideas.svg" width="49%" alt="AI App Ideas — Web Tools" /></a>
+</p>
 
-**[01　ポケモンダメージ計算](https://damage.toukanno.com/)**　ポケモンと技を選び、対戦でのダメージ範囲や何発で倒せるかを確認できます。
+**[01　ポケモンダメージ計算](https://damage.toukanno.com/)**　ポケモンと技を選ぶと、ダメージの幅と、何発で倒せるかが分かります。
 
-**[02　ポケモン バトルシミュレーター](https://battle.toukanno.com/)**　パーティーを組んで、技やタイプ相性を考えながらブラウザで対戦を試せます。
+**[02　ポケモン カスタム対戦](https://battle.toukanno.com/)**　6匹のチームを組んで、CPUや友達とブラウザで対戦。「おまかせ」ならすぐ始められます。（[ソース](https://github.com/toukanno/pokemon-custom-battle-simulator)）
 
-**[03　RainbowMD](https://rainbowmd.toukanno.com/)**　左にMarkdown、右にプレビュー。書きながら仕上がりを確認できるデスクトップエディタです。
+**[03　RainbowMD](https://rainbowmd.toukanno.com/)**　左にMarkdown、右にプレビュー。WindowsとMacのアプリのほか、[Web版](https://rainbowmd-web.vercel.app/)ですぐ試せます。
 
-> **ひと休み。** [Maze Runner で遊ぶ →](https://toukanno.github.io/maze-runner/)　毎回変わる迷路で自己ベストに挑戦。矢印キーかスワイプで操作できます。 [生成ロジックを見る](https://github.com/toukanno/maze-runner)
+**[04　AI App Ideas](https://ideas.toukanno.com/)**　AIが考えたアプリの企画と、その場で使えるミニツール。登録なしで使えます。（[ソース](https://github.com/toukanno/ai-app-idea-generator)）
+
+> **ひと休み。** [キツネの迷路旅で遊ぶ →](https://toukanno.github.io/maze-runner/)　毎回変わる迷路で自己ベストに挑戦。矢印キーかスワイプで操作できます。 [生成ロジックを見る](https://github.com/toukanno/maze-runner)
+
+ほかの作品は **[toukanno.com](https://toukanno.com/)** にまとめています。ポケモン関連の作品は、権利者とは関係のない個人制作の非公式ツールです。
 
 ## About me
 
@@ -46,13 +53,15 @@ I build web applications, AI-powered tools, and desktop software, with a focus o
 
 | Project | Description |
 | :--- | :--- |
-| [**AI UI Kit**](https://github.com/toukanno/ai-ui-kit) | ReactとTypeScriptで作った、AIモデル選択やAPIキー設定の共通コンポーネント |
+| [**リズムストライカー**](https://rhythm.toukanno.com/) | 7本のレーンを流れるノーツを刻む、ブラウザの音ゲー |
+| [**人狼AI**](https://werewolf.toukanno.com/) · [Source](https://github.com/toukanno/werewolf-judgment-ai-web) | AIの村人と議論・投票を楽しむブラウザゲーム |
+| [**人狼ジャッジメント 攻略データベース**](https://jinro.toukanno.com/) · [Source](https://github.com/toukanno/jinro-judgment-fansite) | 役職、立ち回り、編成を調べられる非公式のファンサイト |
+| [**AI Usage Bar**](https://toukanno.github.io/ai-usage-bar/) · [Source](https://github.com/toukanno/ai-usage-bar) | ClaudeとCodexの残り利用枠をMacのメニューバーに表示 |
+| [**AI UI Kit**](https://github.com/toukanno/ai-ui-kit)（アーカイブ） | ReactとTypeScriptで作った、AIモデル選択やAPIキー設定の共通コンポーネント |
 | [**AI App Factory**](https://github.com/toukanno/ai-app-factory) | ブラウザ拡張・デスクトップ・Webユーティリティ11本をまとめたモノレポ |
 | [**VideoFactory AI**](https://github.com/toukanno/video-auto-editor-1) | Laravel / FFmpeg による文字起こし・字幕・動画編集の自動化パイプライン |
 | [**Electron Business App Template**](https://github.com/toukanno/electron-business-app-template) | Electron / React / TypeScript / SQLite による業務帳票管理アプリ |
-| [**AI App Idea Generator**](https://github.com/toukanno/ai-app-idea-generator) · [Website](https://toukanno.github.io/ai-app-idea-generator/) | OpenRouter / GitHub Actions によるアプリアイデアの自動生成・公開 |
 | [**Morning Meeting Generator**](https://github.com/toukanno/asakai-app) | Electron / React Native による朝会支援アプリ |
-| [**AI人狼**](https://werewolf-judgment-ai-web.vercel.app/) · [Source](https://github.com/toukanno/werewolf-judgment-ai-web) | AIの村人と議論・投票を楽しむブラウザゲーム |
 
 </details>
 
